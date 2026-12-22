@@ -49,23 +49,24 @@ M.J.P. Rohilkhand University, Bareilly
 
 ## 🖼️ PCB Design Gallery
 
-### PCB Design – 1
-![PCB Design](Images/pcb.jpg)
+### PCB Design 1
+![PCB Design](./pcb.jpg)
 
-### PCB Design – 2
-![PCB Layout](Images/pcb2.jpg)
+### PCB Design 2
+![PCB Layout](./pcb2.jpg)
 
-### PCB 3D / Design View
-![PCB View](Images/12.jpg)
+### PCB View
+![PCB View](./12.jpg)
 
 ### Circuit Schematic
-![Schematic](Images/Schematic.jpg)
+![Schematic](./Schematic.jpg)
 
-### Additional Design View
-![Additional View](Images/Untitled%201.jpg)
+### Additional Design
+![Additional View](./Untitled%201.jpg)
 
 ## 📦 Download Manufacturing Files
 
-[Download Gerber ZIP](Attendx_Pro-B_Mask.zip)
+[Download Gerber ZIP](./Attendx_Pro-B_Mask.zip)
+_Mask.zip)
 
 
